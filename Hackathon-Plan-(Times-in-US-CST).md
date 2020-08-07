@@ -1,5 +1,3 @@
-MTA Hackathon Plan (Times in US CST)
-
 Features (in priority order):
 1. Feature list here
 
