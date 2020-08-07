@@ -1,4 +1,7 @@
 Features (in priority order):
+1. Demo presentation
+1. Demo video
+1. Summary video
 1. Drone deployment
 1. Smart contract deployment
 1. Website deployment
