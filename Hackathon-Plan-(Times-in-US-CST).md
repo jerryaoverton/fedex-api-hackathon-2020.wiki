@@ -27,6 +27,7 @@
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Fedex hackathon overview
 * [10:00 AM-05:00 PM] Features:
+1. HTML templates complete [HK]
 1. Drone deployment [PP]
 1. Smart contract deployment [JO]
 1. Website deployment [DD]
