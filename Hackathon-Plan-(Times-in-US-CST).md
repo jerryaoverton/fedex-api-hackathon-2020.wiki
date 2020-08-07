@@ -47,6 +47,7 @@
 1. Make a general order [DD]
 1. Make a delivery order [DD]
 1. Find and do a job (drone) [PP]
+1. Raw presentation [JO]
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
