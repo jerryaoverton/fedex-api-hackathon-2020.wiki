@@ -27,13 +27,14 @@
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Fedex hackathon overview
 * [10:00 AM-05:00 PM] Features:
-1. Drone deployment
-1. Smart contract deployment
-1. Website deployment
+1. Drone deployment [PP]
+1. Smart contract deployment [JO]
+1. Website deployment [DD]
 1. Register user
-1. Register drone
+1. Register drone [PP]
 1. Update user profile
-1. Update drone profile
+1. Update drone profile [PP]
+1. Demo scripts and recordings [JO]
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
@@ -41,11 +42,11 @@
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Development consultation
 * [10:00 AM-05:00 PM] Features:
-1. Demo video
+1. Demo video [HK]
 1. Shop for services
 1. Make a general order
 1. Make a delivery order
-1. Find and do a job (drone)
+1. Find and do a job (drone) [PP]
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
@@ -53,10 +54,10 @@
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
-1. Demo presentation
-1. Put in for maintenance (drone)
+1. Demo presentation [HK]
+1. Put in for maintenance (drone) [PP]
 1. Review orders
-1. Verify maintenance (drone)
+1. Verify maintenance (drone) [PP]
 1. Complete an order and pay for services
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
@@ -65,7 +66,7 @@
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
-1. Summary video
+1. Summary video [HK]
 1. Complete maintenance and Pay (drone)
 1. Check wallet
 1. Retire (drone)
