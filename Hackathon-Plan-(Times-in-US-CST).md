@@ -42,6 +42,10 @@ Tuesday, Aug 11
 * [10:00 AM – 11:00 AM] Development consultation
 * [10:00 AM-05:00 PM] Features:
 1. Demo video
+1. Shop for services
+1. Make a general order
+1. Make a delivery order
+1. Find and do a job (drone)
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
@@ -50,6 +54,10 @@ Wednesday, Aug 12
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
 1. Demo presentation
+1. Put in for maintenance (drone)
+1. Review orders
+1. Verify maintenance (drone)
+1. Complete an order and pay for services
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
@@ -58,6 +66,10 @@ Thursday, Aug 13
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
 1. Summary video
+1. Complete maintenance and Pay (drone)
+1. Check wallet
+1. Retire (drone)
+1. Exchange tokens
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
