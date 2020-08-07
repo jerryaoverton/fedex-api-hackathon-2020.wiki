@@ -31,7 +31,7 @@
 > 1. HTML templates complete [HK]
 > 1. Drone deployment [PP]
 > 1. Smart contract deployment [JO]
-> 1. Website deployment [DD]
+> 1. Website deployment [SA]
 > 1. Register user [DD]
 > 1. Register drone [PP]
 > 1. Update user profile [SA]
