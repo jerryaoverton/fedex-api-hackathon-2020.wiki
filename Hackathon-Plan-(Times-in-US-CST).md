@@ -1,5 +1,16 @@
 Features (in priority order):
-1. Feature list here
+1. Drone deployment
+1. Smart contract deployment
+1. Website deployment
+1. Register user
+1. Update profile
+1. Shop for services
+1. Make an order
+1. Review orders
+1. Pay for services
+1. Check wallet
+1. Exchange tokens
+
 
 Monday, Aug 10
 * [08:00 AM – 08:15 AM] Team check in
