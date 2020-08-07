@@ -27,6 +27,9 @@ Monday, Aug 10
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Fedex hackathon overview
 * [10:00 AM-05:00 PM] Features:
+1. Drone deployment
+1. Smart contract deployment
+1. Website deployment
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
