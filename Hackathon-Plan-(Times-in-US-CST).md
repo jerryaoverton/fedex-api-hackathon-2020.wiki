@@ -12,8 +12,8 @@ Features (in priority order):
 1. Put in for maintenance (drone)
 1. Review orders
 1. Verify maintenance (drone)
-1. Pay for services
-1. Pay for maintenance (drone)
+1. Complete an order and pay for services
+1. Complete maintenance and Pay (drone)
 1. Check wallet
 1. Retire (drone)
 1. Exchange tokens
