@@ -81,9 +81,9 @@
 * [10:30 AM – 3:00 PM] Team presentations
 
 **Keys to Success:**
+1. HTML templates [HK]
 1. Deployed, available services [DD], [PP], [JO]
 1. Integrating with Fedex [DD]
-1. HTML templates [HK]
 1. Creating demo from templates [HK]
 
 **Parking Lot:**
