@@ -30,6 +30,10 @@ Monday, Aug 10
 1. Drone deployment
 1. Smart contract deployment
 1. Website deployment
+1. Register user
+1. Register drone
+1. Update user profile
+1. Update drone profile
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
