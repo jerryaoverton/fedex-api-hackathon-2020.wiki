@@ -1,4 +1,4 @@
-Features (in priority order):
+****Features (in priority order):
 1. Demo presentation
 1. Demo video
 1. Summary video
@@ -23,7 +23,7 @@ Features (in priority order):
 1. Exchange tokens
 
 
-Monday, Aug 10
+****Monday, Aug 10
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Fedex hackathon overview
 * [10:00 AM-05:00 PM] Features:
@@ -37,7 +37,7 @@ Monday, Aug 10
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
-Tuesday, Aug 11
+****Tuesday, Aug 11
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Development consultation
 * [10:00 AM-05:00 PM] Features:
@@ -49,7 +49,7 @@ Tuesday, Aug 11
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
-Wednesday, Aug 12
+****Wednesday, Aug 12
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
@@ -61,7 +61,7 @@ Wednesday, Aug 12
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
-Thursday, Aug 13
+****Thursday, Aug 13
 * [08:00 AM – 08:15 AM] Team check in
 * [10:00 AM – 11:00 AM] Hackathon mediation
 * [10:00 AM-05:00 PM] Features:
@@ -73,14 +73,14 @@ Thursday, Aug 13
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
 
-Friday, Aug 14
+****Friday, Aug 14
 * [08:00 AM – 08:15 AM] Team check in
 * [10:30 AM – 3:00 PM] Team presentations
 
-Keys to Success:
+****Keys to Success:
 1. Key
 
-Parking Lot:
+****Parking Lot:
 1. Item
 
 
