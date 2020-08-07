@@ -3,12 +3,19 @@ Features (in priority order):
 1. Smart contract deployment
 1. Website deployment
 1. Register user
-1. Update profile
+1. Register drone
+1. Update user profile
+1. Update drone profile
 1. Shop for services
+1. Find and do a job (drone)
 1. Make an order
+1. Put in for maintenance (drone)
 1. Review orders
+1. Verify maintenance (drone)
 1. Pay for services
+1. Pay for maintenance (drone)
 1. Check wallet
+1. Retire (drone)
 1. Exchange tokens
 
 
