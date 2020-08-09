@@ -1,4 +1,5 @@
 ## **Features (in priority order):**
+1. Demo scripts and recordings
 1. Demo presentation
 1. Demo video
 1. Summary video
