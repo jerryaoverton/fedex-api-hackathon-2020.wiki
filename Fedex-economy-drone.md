@@ -1,6 +1,8 @@
 
 Drone URL 👍 https://fedex-economy-drone.herokuapp.com/
 
+Every Drone should have this state machine installed in it. So this state machine logic flow is based on individual drone behavior
+
 Register and Profile Update of Drone:
 
 1. The app will initialize a unique ID for every Drone using UUID, which uses timestamp. So the ID wont be repeated.
