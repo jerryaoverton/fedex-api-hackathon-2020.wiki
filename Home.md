@@ -89,6 +89,6 @@
 1. Creating demo from templates [HK]
 
 ## **Parking Lot:**
-1. JO : In SmartContract Webservice for "Register", we will require a method change for accepting the "POST" type of data from website.
+1. ~~JO : In SmartContract Webservice for "Register", we will require a method change for accepting the "POST" type of data from website.~~
 
 
