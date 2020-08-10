@@ -33,10 +33,10 @@
 > 1. ~~Drone deployment [PP]~~
 > 1. ~~Smart contract deployment [JO]~~
 > 1. ~~Website deployment [SA]~~
-> 1. Register user [DD]
-> 1. Register drone [PP]
-> 1. Update user profile [SA]
-> 1. Update drone profile [PP]
+> 1. ~~Register user [DD]~~
+> 1. ~~Register drone [PP]~~
+> 1. ~~Update user profile [SA]~~
+> 1. ~~Update drone profile [PP]~~
 > 1. ~~Demo scripts and recordings [JO]~~
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
@@ -49,7 +49,7 @@
 > 1. Shop for services [SA]
 > 1. Make a general order [DD]
 > 1. Make a delivery order [DD]
-> 1. Find and do a job (drone) [PP]
+> 1. ~~Find and do a job (drone) [PP]~~
 > 1. Raw presentation [JO]
 * [11:00 AM – 11:15 AM] Team check-in
 * [05:00 PM – 06:00 PM] Test/team check-in
