@@ -18,8 +18,8 @@ Find and Do a job:
 
 2. Once a new job is broadcasted, Drone checks for the status (=active), delivery provider(=drone) and shipment weight (should be upto the capacity of the Drone) and picks up the order. Sets order status=inprogress, broadcast it. (prevents other drone to pick it up)
 
-3.complete processing of the order, set order status=completed, broadcast it. Receive payment from user
+3. complete processing of the order, set order status=completed, broadcast it. Receive payment from user.
 
-4.Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
+4. Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
 
-5.Capacity of drone is randomly generated between 3 and 5. 
+5. Capacity of drone is randomly generated between 3lbs and 5lbs. 
