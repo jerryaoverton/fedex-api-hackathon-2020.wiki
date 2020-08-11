@@ -28,7 +28,11 @@ API integration:
 (Find and Do a job:)
 1. Drone will listen for orders in active state.
 2. Drone will get customer address where the order will be delivered and use FedEx API to validate if the address is valid.
-3. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further.
+3. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further even by other drones (saving resources). 
+
+**Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] **
+
+4. Before picking up an order, Drone will check using FedEx Service Availability API, if "FEDEX_FREIGHT_PRIORITY" service is available between drone's location and customer location. If yes, drone will pick it up. If not, the order will remain open for other drones to validate.
 
 Maintenance:
 1. If number of consecutive order is 3, then drone will go in for maintenance.
@@ -45,5 +49,6 @@ Check and Pay for Maintenance:
 
 
 FedExAPI's used:
-1. Authenticate - to get token
-2. Address Validation - to resolve address
+1. Authentication API - to get token
+2. Address Validation API- to resolve address
+3. Service Availability API - to find if services are available between source and destination location
