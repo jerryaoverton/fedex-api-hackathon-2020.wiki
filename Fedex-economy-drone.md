@@ -16,10 +16,26 @@ IN TESTING AND NOT DEPLOYED:
 Find and Do a job:
 1. Drone will listen for orders in active state.
 
-2. Once a new job is broadcasted, Drone checks for the status (=active), delivery provider(=drone) and shipment weight (should be upto the capacity of the Drone) and picks up the order. Sets order status=inprogress, broadcast it. (prevents other drone to pick it up)
+2. Once a new job is broadcasted, Drone checks for the its current status (!=under maintenance and !=retired),order status (=active), delivery provider(=drone) and shipment weight (should be upto the capacity of the Drone) and picks up the order. Sets order status=inprogress, broadcast it. (prevents other drone to pick it up)
 
 3. complete processing of the order, set order status=completed, broadcast it. Receive payment from user.
 
 4. Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
 
 5. Capacity of drone is randomly generated between 3lbs and 5lbs. 
+
+
+Maintenance:
+1. If number of consecutive order is 3, then drone will go in for maintenance.
+2. Gets list of all service providers
+3. identify best service provider (who provides service in less rate)
+4. update order for that provider
+
+Check and Pay for Maintenance:
+1. check if the order for service from this drone is completed by the service provider. till then wait.
+   to check if order for service request is completed:
+   listen to all orders while status='under maintenance', check if the order is for drone and in completed status.
+
+2. Once order is completed pay the service provider with maintenance fee, update drone's profile . Reset Drone's status to wait for new orders again.
+
+
