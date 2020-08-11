@@ -6,9 +6,9 @@
 1. ~~Drone deployment~~
 1. ~~Smart contract deployment~~
 1. ~~Website deployment~~
-1. Register user
+1. ~~Register user~~
 1. Register drone
-1. Update user profile
+1. ~~Update user profile~~
 1. Update drone profile
 1. Shop for services
 1. Make a general order
@@ -33,7 +33,7 @@
 > 1. ~~Drone deployment [PP]~~
 > 1. ~~Smart contract deployment [JO]~~
 > 1. ~~Website deployment [SA]~~
-> 1. ~~Register user [DD]~~
+> 1. ~~Register user [SA]~~
 > 1. ~~Register drone [PP]~~
 > 1. ~~Update user profile [SA]~~
 > 1. ~~Update drone profile [PP]~~
@@ -47,7 +47,7 @@
 * [10:00 AM-05:00 PM] Features:
 > 1. Demo video [HK]
 > 1. Shop for services [SA]
-> 1. Make a general order [DD]
+> 1. Make a general order [SA]
 > 1. Make a delivery order [DD]
 > 1. ~~Find and do a job (drone) [PP]~~
 > 1. Raw presentation [JO]
