@@ -10,10 +10,9 @@ Every Drone should have this state machine installed in it. So this state machin
 3. After successful registration, Drone will seed itself with 100 coins from FedEX to participate into fedex economy with some initial amount.
 4. Drone updates its profile to smart contract with details of its name, type of service, location and some key properties like max weight capacity that drone can carry, its type & duration it can fly between charging. 
 
-**Find and Do a job:(API integrated)
-**
-***
-## **FedExAPI's used in this module:**
+**Find and Do a job:(API integrated)**
+
+**FedExAPI's used in this module:**
 * Authentication API - to get token
 * Address Validation API- to resolve address
 * Service Availability API - to find if services are available between source and destination location
