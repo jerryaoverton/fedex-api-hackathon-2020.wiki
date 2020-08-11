@@ -44,3 +44,6 @@ Check and Pay for Maintenance:
 2. Once order is completed pay the service provider with maintenance fee, update drone's profile . Reset Drone's status to wait for new orders again.
 
 
+FedExAPI's used:
+Authenticate - to get token
+Address Validation - to resolve address
