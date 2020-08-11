@@ -12,16 +12,12 @@ Every Drone should have this state machine installed in it. So this state machin
 
 **Find and Do a job:(API integrated)**
 
-**FedExAPI's used in this module:**
-* Authentication API - to get token
-* Address Validation API- to resolve address
-* Service Availability API - to find if services are available between source and destination location
 
 1. Drone will listen for orders in active state.
 
 2. Once a new job is broadcasted,Drone will get customer address where the order will be delivered and use FedEx API to validate if the address is valid. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further even by other drones (saving resources). 
 
-### Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] 
+** Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] **
 
 3. Before picking up an order, Drone will check using FedEx Service Availability API, if "FEDEX_FREIGHT_PRIORITY" service is available between drone's location and customer location. If yes, drone will pick it up. If not, the order will remain open for other drones to validate.
 
@@ -32,6 +28,12 @@ Every Drone should have this state machine installed in it. So this state machin
 6. Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
 
 7. Capacity of drone is randomly generated between 3lbs and 5lbs. 
+
+**FedExAPI's used in this module:**
+* Authentication API - to get token
+* Address Validation API- to resolve address
+* Service Availability API - to find if services are available between source and destination location
+
 
 
 IN TESTING AND NOT DEPLOYED:
