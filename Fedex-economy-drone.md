@@ -10,29 +10,32 @@ Register and Profile Update of Drone:
 3. After successful registration, Drone will seed itself with 100 coins from FedEX to participate into fedex economy with some initial amount.
 4. Drone updates its profile to smart contract with details of its name, type of service, location and some key properties like max weight capacity that drone can carry, its type & duration it can fly between charging. 
 
-Find and Do a job:
+Find and Do a job:(API integrated)
+* _FedExAPI's used:_
+* Authentication API - to get token
+* Address Validation API- to resolve address
+* Service Availability API - to find if services are available between source and destination location
+
 1. Drone will listen for orders in active state.
 
-2. Once a new job is broadcasted, Drone checks for the its current status (!=under maintenance and !=retired),order status (=active), delivery provider(=drone) and shipment weight (should be upto the capacity of the Drone) and picks up the order. Sets order status=inprogress, broadcast it. (prevents other drone to pick it up)
+2. Once a new job is broadcasted,Drone will get customer address where the order will be delivered and use FedEx API to validate if the address is valid. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further even by other drones (saving resources). 
 
-3. complete processing of the order, set order status=completed, broadcast it. Receive payment from user.
+**Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] **
 
-4. Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
+3. Before picking up an order, Drone will check using FedEx Service Availability API, if "FEDEX_FREIGHT_PRIORITY" service is available between drone's location and customer location. If yes, drone will pick it up. If not, the order will remain open for other drones to validate.
 
-5. Capacity of drone is randomly generated between 3lbs and 5lbs. 
+4.Drone checks for the its current status (!=under maintenance and !=retired),order status (=active), delivery provider(=drone) and shipment weight (should be upto the capacity of the Drone) and picks up the order. Sets order status=inprogress, broadcast it. (prevents other drone to pick it up)
+
+5. complete processing of the order, set order status=completed, broadcast it. Receive payment from user.
+
+6. Maximum possible capacity of current drones is 5lbs, so for orders with weight more than that, drone sets status=operational_error and wont process it further.
+
+7. Capacity of drone is randomly generated between 3lbs and 5lbs. 
 
 
 IN TESTING AND NOT DEPLOYED:
 -----------------------------
-API integration:
-(Find and Do a job:)
-1. Drone will listen for orders in active state.
-2. Drone will get customer address where the order will be delivered and use FedEx API to validate if the address is valid.
-3. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further even by other drones (saving resources). 
 
-**Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] **
-
-4. Before picking up an order, Drone will check using FedEx Service Availability API, if "FEDEX_FREIGHT_PRIORITY" service is available between drone's location and customer location. If yes, drone will pick it up. If not, the order will remain open for other drones to validate.
 
 Maintenance:
 1. If number of consecutive order is 3, then drone will go in for maintenance.
