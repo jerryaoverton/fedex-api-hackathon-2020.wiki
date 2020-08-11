@@ -7,7 +7,7 @@
 1. ~~Smart contract deployment~~
 1. ~~Website deployment~~
 1. ~~Register user~~
-1. Register drone
+1. ~~Register drone~~
 1. ~~Update user profile~~
 1. Update drone profile
 1. Shop for services
