@@ -21,7 +21,7 @@ Every Drone should have this state machine installed in it. So this state machin
 
 2. Once a new job is broadcasted,Drone will get customer address where the order will be delivered and use FedEx API to validate if the address is valid. Only orders with valid shipping address will be processed, rest will be marked as 'Invalid Address' and wont be processed further even by other drones (saving resources). 
 
-**Assumption made :[ Once Drones are a part of FedEx economy, it will come under FEDEX_FREIGHT_PRIORITY service] **
+**Assumption made :[ Once Drones are a part of FedEx economy, it will come under **FEDEX_FREIGHT_PRIORITY **service] **
 
 3. Before picking up an order, Drone will check using FedEx Service Availability API, if "FEDEX_FREIGHT_PRIORITY" service is available between drone's location and customer location. If yes, drone will pick it up. If not, the order will remain open for other drones to validate.
 
