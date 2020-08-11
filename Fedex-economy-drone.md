@@ -45,5 +45,5 @@ Check and Pay for Maintenance:
 
 
 FedExAPI's used:
-Authenticate - to get token
-Address Validation - to resolve address
+1. Authenticate - to get token
+2. Address Validation - to resolve address
