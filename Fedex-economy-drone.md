@@ -34,17 +34,24 @@ Every Drone should have this state machine installed in it. So this state machin
 * Address Validation API- to resolve address
 * Service Availability API - to find if services are available between source and destination location
 
+Maintenance:
+1. If number of consecutive order is 3, then drone will go in for maintenance.
+2. Gets list of all service providers who provides 'DroneMaintenance' service. If there is no service provider, Drone will process 3 more orders and check again.
+3. If service providers are there, identify best service provider (who provides service in less rate)
+4. Drone gets nearest fedEx location through FedEX location API.
+5. Places an order to service provider to meet at FedEx location for servicing it.
+6. Moves drone into maintenance mode.
+
+**FedExAPI's used in this module:**
+* Authentication API - to get token
+* FedEx Locations Search API - to get location of nearest FedEX 
 
 
 IN TESTING AND NOT DEPLOYED:
 -----------------------------
 
 
-Maintenance:
-1. If number of consecutive order is 3, then drone will go in for maintenance.
-2. Gets list of all service providers
-3. identify best service provider (who provides service in less rate)
-4. update order for that provider
+
 
 Check and Pay for Maintenance:
 1. check if the order for service from this drone is completed by the service provider. till then wait.
