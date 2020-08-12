@@ -52,7 +52,7 @@ check if the order for service from this drone is completed by the service provi
 
 Once order is completed pay the service provider with maintenance fee, update drone's profile . Reset Drone's status to wait for new orders again.
 
-IN TESTING AND NOT DEPLOYED:
------------------------------
 
-
+**Drone Retiring:**
+1. Drone will wait for 50 idle periods or 50 max jobs. If either of these conditions is met, Drone will retire.
+2. Drone will seed back all its existing coins to fedex account
