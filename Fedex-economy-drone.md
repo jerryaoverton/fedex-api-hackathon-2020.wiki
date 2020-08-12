@@ -34,7 +34,7 @@ Every Drone should have this state machine installed in it. So this state machin
 * Address Validation API- to resolve address
 * Service Availability API - to find if services are available between source and destination location
 
-Maintenance:
+**Maintenance:**
 1. If number of consecutive order is 3, then drone will go in for maintenance.
 2. Gets list of all service providers who provides 'DroneMaintenance' service. If there is no service provider, Drone will process 3 more orders and check again.
 3. If service providers are there, identify best service provider (who provides service in less rate)
