@@ -10,8 +10,8 @@
 1. ~~Register drone~~
 1. ~~Update user profile~~
 1. Update drone profile
-1. Shop for services
-1. Make a general order
+1. ~~Shop for services~~
+1. ~~Make a general order~~
 1. Make a delivery order
 1. Find and do a job (drone)
 1. Put in for maintenance (drone)
@@ -46,8 +46,8 @@
 * [10:00 AM – 11:00 AM] Development consultation
 * [10:00 AM-05:00 PM] Features:
 > 1. Demo video [HK]
-> 1. Shop for services [SA]
-> 1. Make a general order [SA]
+> 1. ~~Shop for services [SA]~~
+> 1. ~~Make a general order [SA]~~
 > 1. Make a delivery order [DD]
 > 1. ~~Find and do a job (drone) [PP]~~
 > 1. ~~Raw presentation [JO]~~
