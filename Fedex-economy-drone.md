@@ -46,7 +46,7 @@ Every Drone should have this state machine installed in it. So this state machin
 * Authentication API - to get token
 * FedEx Locations Search API - to get location of nearest FedEX 
 
-Check and Pay for Maintenance:
+**Check and Pay for Maintenance:**
 
 check if the order for service from this drone is completed by the service provider. till then wait. to check if order for service request is completed: listen to all orders while status='under maintenance', check if the order is for drone and in completed status.
 
