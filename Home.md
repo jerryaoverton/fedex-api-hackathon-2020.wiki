@@ -9,7 +9,7 @@
 1. ~~Register user~~
 1. ~~Register drone~~
 1. ~~Update user profile~~
-1. Update drone profile
+1. ~~Update drone profile~~
 1. ~~Shop for services~~
 1. ~~Make a general order~~
 1. Make a delivery order
